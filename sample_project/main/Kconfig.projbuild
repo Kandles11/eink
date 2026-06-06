@@ -1,0 +1,15 @@
+menu "Bitcoin Ticker"
+
+config WIFI_SSID
+    string "WiFi SSID"
+    default "glorpnet"
+    help
+        Your WiFi AP SSID.
+
+config WIFI_PASSWORD
+    string "WiFi Password"
+    default "inthedrawerbythefridge"
+    help
+        Your WiFi AP password.
+
+endmenu
